@@ -5,7 +5,7 @@
 
 This file will cover quick start installation and setup of Docker for ArchLinux
 
-~~~~~~~~~~~~
+
 1. Run `sudo pacman -Syu`
 2. After updating, run `sudo pacman -S docker` and `sudo pacman -S docker-compose`, this installs the docker packages needed
 3. Setup the storage driver. Arch documentation recommends that we use overlay2. Edit/create /etc/docker/daemon.json and put the following in the json:
@@ -25,6 +25,8 @@ If you are looking for more indepth documentation, please refer to:
 https://wiki.archlinux.org/index.php/docker
 
 ## Kali rolling (thanks to Zykritch)
+
+```bash
 root@kali:~/go/src/hello# apt-get update
 Hit:1 http://kali.download/kali kali-rolling InRelease
 Reading package lists... Done
@@ -320,3 +322,4 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 
 root@kali:~/go/src/hello# go version
+```
