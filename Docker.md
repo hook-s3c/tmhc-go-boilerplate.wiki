@@ -1,4 +1,4 @@
-# Setting up Docker on; (WIP - needs formatting)
+# Setting up Docker on; (WIP)
 
 
 ## Arch (thanks to cgnetsec25)
